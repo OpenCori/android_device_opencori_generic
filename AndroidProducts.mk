@@ -1,2 +1,2 @@
 PRODUCT_MAKEFILES := \
-    $(LOCAL_DIR)/full_test.mk
+    $(LOCAL_DIR)/full_ocgeneric.mk
